@@ -7,7 +7,7 @@ import pathlib
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-COLLECTIONS = {"men": "mens-best-sellers", "women": "womens-best-sellers"}
+COLLECTIONS = {"men": "best-sellers-1", "women": "womens-best-sellers"}
 
 
 def fetch_ids(handle):
